@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Management Report Dashboard - Dynamic view of registered clients and employees.">
+    <title>Management Report Dashboard</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="header-content">
+                <h1>Report Dashboard</h1>
+                <p class="subtitle">Real-time management overview</p>
+            </div>
+            <button id="refresh-btn" class="primary-btn">Refresh Data</button>
+        </header>
+
+        <main>
+            <!-- Clients Section -->
+            <section class="report-section" id="clients-section">
+                <div class="section-header">
+                    <h2>Registered Clients</h2>
+                    <span class="badge" id="clients-count">0 Total</span>
+                </div>
+                <div class="table-container glass-effect">
+                    <table id="clients-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Status</th>
+                                <th>Date Joined</th>
+                            </tr>
+                        </thead>
+                        <tbody id="clients-body">
+                            <!-- Data will be injected here -->
+                            <tr class="loading-row"><td colspan="4">Fetching clients...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Employees Section -->
+            <section class="report-section" id="employees-section">
+                <div class="section-header">
+                    <h2>Our Employees</h2>
+                    <span class="badge" id="employees-count">0 Total</span>
+                </div>
+                <div class="table-container glass-effect">
+                    <table id="employees-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Role</th>
+                                <th>Department</th>
+                                <th>Salary</th>
+                            </tr>
+                        </thead>
+                        <tbody id="employees-body">
+                            <!-- Data will be injected here -->
+                            <tr class="loading-row"><td colspan="4">Fetching employees...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Management Systems Inc. | Internal Report</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
